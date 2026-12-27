@@ -1,0 +1,5 @@
+class: ChunkMeta
+fields:
+  chunkIndex: int
+  density: String
+  wordCount: int

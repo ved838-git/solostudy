@@ -1,0 +1,13 @@
+class: StudyChunkCache
+table: study_chunk_caches
+fields:
+  sessionKey: String
+  chunkIndex: int
+  language: String
+  payloadJson: String
+  audioFilename: String?
+  createdAt: DateTime
+indexes:
+  study_chunk_cache_lookup_idx:
+    fields: sessionKey, chunkIndex, language
+    unique: true

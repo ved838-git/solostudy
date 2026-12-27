@@ -1,0 +1,14 @@
+# Environment secrets (NEVER commit)
+.env
+**/.env
+**/config/passwords.yaml
+
+# Serverpod local state & generated audio cache
+**/.serverpod/
+**/audio_cache/
+*.mp3
+
+# Dart / Flutter build artifacts
+**/.dart_tool/
+**/build/
+solostudy/solostudy_server/web/app/

@@ -1,0 +1,12 @@
+class: StudyChunk
+table: study_chunks
+fields:
+  sessionKey: String
+  chunkIndex: int
+  rawText: String
+  wordCount: int
+  density: String
+indexes:
+  study_chunk_session_idx:
+    fields: sessionKey, chunkIndex
+    unique: true

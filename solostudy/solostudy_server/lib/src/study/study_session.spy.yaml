@@ -1,0 +1,11 @@
+class: StudySession
+table: study_sessions
+fields:
+  sessionKey: String
+  fileName: String
+  totalChunks: int
+  createdAt: DateTime
+indexes:
+  study_session_key_idx:
+    fields: sessionKey
+    unique: true

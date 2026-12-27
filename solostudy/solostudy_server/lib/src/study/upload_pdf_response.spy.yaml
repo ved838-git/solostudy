@@ -1,0 +1,6 @@
+class: UploadPdfResponse
+fields:
+  sessionId: String
+  fileName: String
+  totalChunks: int
+  chunksMeta: List<ChunkMeta>

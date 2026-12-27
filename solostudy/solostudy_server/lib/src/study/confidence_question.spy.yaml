@@ -1,0 +1,6 @@
+class: ConfidenceQuestion
+fields:
+  question: String
+  options: List<String>
+  correctIndex: int
+  gentleHint: String

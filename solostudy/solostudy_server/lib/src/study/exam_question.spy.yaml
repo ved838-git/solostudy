@@ -1,0 +1,6 @@
+class: ExamQuestion
+fields:
+  question: String
+  options: List<String>
+  correctIndex: int
+  simplifiedReexplanation: String

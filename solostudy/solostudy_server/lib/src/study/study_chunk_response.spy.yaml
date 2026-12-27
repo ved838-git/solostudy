@@ -1,0 +1,14 @@
+class: StudyChunkResponse
+fields:
+  chunkIndex: int
+  density: String
+  wordCount: int
+  chunkTitle: String
+  explanationNative: String
+  keyTakeaways: List<String>
+  confidenceQuestion: ConfidenceQuestion
+  examQuestion: ExamQuestion
+  audioUrl: String?
+  audioBase64: String?
+  ttsEngine: String
+  warning: String?
